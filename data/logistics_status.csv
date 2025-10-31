@@ -1,0 +1,4 @@
+LogisticsID,ShipmentName,Status,Origin,ShippedDate,EstimatedArrival,Notes
+L001,Shipment A,In Transit,FoxLite Port,2025-10-20,2025-10-30,On time
+L002,Shipment B,Delayed,Hangzhou Hub,2025-10-22,2025-11-05,Delayed - Customs
+L003,Shipment C,Pending,Shenzhen Depot,2025-10-25,2025-11-04,Pending

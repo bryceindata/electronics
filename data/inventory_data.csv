@@ -1,0 +1,7 @@
+ProductID,ProductName,Category,StockLevel,ReorderPoint,Supplier,LeadTimeDays
+P001,Goldie SmartWatch 4,Wearables,450,300,Shenzhen TimeTech,5
+P002,Goldie Home Assistant,Smart Home,120,80,Hangzhou SmartWorks,7
+P003,Goldie X10 Smartphone,Mobile,800,600,Foxlite Electronics,10
+P004,Goldie FitTracker Pro,Fitness,250,200,FitCore Supplies,6
+P005,Goldie Earbuds S,Audio,600,400,Aurora Audio Ltd,4
+P006,Goldie Smart Thermostat,Smart Home,90,50,HomeSense Co,12

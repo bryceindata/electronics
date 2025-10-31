@@ -1,0 +1,4 @@
+RiskID,RiskType,Likelihood,Impact,MitigationPlan,EscalationStatus,AffectedProducts
+R001,Supplier Delay,High,Medium,Identify alternate suppliers; expedite freight,Open,P003
+R002,Shipping Hold,Medium,High,Engage customs broker; reroute if needed,Monitoring,"P003,P002"
+R003,Demand Surge,Low,High,Increase safety stock; prioritize production,Open,"P003,P001"
